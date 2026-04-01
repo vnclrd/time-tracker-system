@@ -1,0 +1,7 @@
+button {
+    width: 100%;
+    padding: 20px; /* Large tap area */
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
