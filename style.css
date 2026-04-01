@@ -1,7 +1,90 @@
-button {
-    width: 100%;
-    padding: 20px; /* Large tap area */
-    font-size: 1.2rem;
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Centers vertically */
+    min-height: 100vh;   /* Ensures it takes full screen height */
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers internal contents */
+}
+
+h2 { color: #333; margin-bottom: 10px; }
+.subtitle { color: #777; font-size: 0.95rem; margin-bottom: 30px; }
+
+.input-group {
+    width: 100%; /* Ensures group takes full container width */
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
     margin-bottom: 10px;
-    border-radius: 8px;
+    color: #444;
+    font-size: 1rem;
+}
+
+/* BIGGER DROPDOWNS */
+select {
+    width: 100%;
+    padding: 16px; /* Increased padding */
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    font-size: 1.1rem; /* Increased font size */
+    background-color: #f9f9f9;
+    color: #333;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+select:focus {
+    outline: none;
+    border-color: #28a745;
+}
+
+.button-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+/* REFINED BUTTON (NOT TOO BIG) */
+button {
+    width: 70%; /* Not full width anymore */
+    padding: 14px 20px;
+    font-size: 1.05rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px; /* Rounded pill shape for a modern look */
+    cursor: pointer;
+    background-color: #28a745;
+    color: white;
+    transition: transform 0.1s, background-color 0.3s;
+    box-shadow: 0 4px 6px rgba(40, 167, 69, 0.2);
+}
+
+button:active { 
+    transform: scale(0.96); 
+}
+
+#status {
+    margin-top: 25px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    min-height: 24px;
 }

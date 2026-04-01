@@ -3,40 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Employee Time Tracker</title>
+    <title>Attendance System</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <div class="container">
-        <h2>Shift Time Tracker</h2>
-        <p class="subtitle">Select your details below to Time In/Out</p>
-
+        <h2>Mama Susan's Time In Tracker</h2>
+        <br>
         <div class="input-group">
-            <label for="employeeCode">Employee Name</label>
-            <select id="employeeCode">
-                <option value="">-- Select Name --</option>
-                <option value="EAMS2026">Edgar Allan</option>
-                <option value="ALMS2026">Anne Lynnette</option>
-                <option value="JLMS2026">John Lord</option>
-                <option value="QMS2026">Queenie</option>
-                <option value="CMS2026">Carla</option>
+            <label for="employeeName">Select Your Name</label>
+            <select id="employeeName">
+                <option value="">-- Choose Name --</option>
+                <option value="Edgar Allan">Edgar Allan</option>
+                <option value="Anne Lynnette">Anne Lynnette</option>
+                <option value="John Lord">John Lord</option>
+                <option value="Queenie">Queenie</option>
+                <option value="Carla">Carla</option>
             </select>
         </div>
 
         <div class="input-group">
-            <label for="shift">Current Shift</label>
+            <label for="shift">Select Your Shift</label>
             <select id="shift">
-                <option value="">-- Select Shift --</option>
-                <option value="MORNING (7:30AM-7:30PM)">MORNING SHIFT (7:30 AM - 7:30 PM)</option>
-                <option value="NIGHT 1 (7:00PM-7:00AM)">NIGHT SHIFT 1 (7:00 PM - 7:00 AM)</option>
-                <option value="NIGHT 2 (7:30PM-7:30AM)">NIGHT SHIFT 2 (7:30 PM - 7:30 AM)</option>
+                <option value="">-- Choose Shift --</option>
+                <option value="MORNING (7:30AM-7:30PM)">MORNING (7:30 AM - 7:30 PM)</option>
+                <option value="NIGHT 1 (7:00PM-7:00AM)">NIGHT 1 (7:00 PM - 7:00 AM)</option>
+                <option value="NIGHT 2 (7:30PM-7:30AM)">NIGHT 2 (7:30 PM - 7:30 AM)</option>
             </select>
         </div>
 
         <div class="button-container">
-            <button onclick="recordTime('Time In')" class="btn-in">TIME IN</button>
-            <button onclick="recordTime('Time Out')" class="btn-out">TIME OUT</button>
+            <button onclick="recordTime()">RECORD TIME IN</button>
         </div>
 
         <p id="status"></p>
